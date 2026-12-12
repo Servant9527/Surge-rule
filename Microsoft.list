@@ -5,8 +5,6 @@
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 4
 # DOMAIN-SUFFIX: 663
-# PROCESS-NAME: 2
-# USER-AGENT: 3
 # TOTAL: 673
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,1drv.ms
@@ -676,8 +674,4 @@ DOMAIN-KEYWORD,microsoft
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,onedrive
 DOMAIN-KEYWORD,skydrive
-USER-AGENT,Microsoft*
-USER-AGENT,OneDrive*
-USER-AGENT,OneDriveiOSApp*
-PROCESS-NAME,OneDrive
-PROCESS-NAME,OneDriveUpdater
+DOMAIN-SUFFIX,onedrive.live.com

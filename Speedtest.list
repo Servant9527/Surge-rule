@@ -4,7 +4,6 @@
 # UPDATED: 2026-09-28 04:43:02
 # DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 7
-# USER-AGENT: 1
 # TOTAL: 9
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,ooklaserver.net
@@ -14,4 +13,3 @@ DOMAIN-SUFFIX,speedtest.co
 DOMAIN-SUFFIX,speedtest.net
 DOMAIN-SUFFIX,speedtestcustom.com
 DOMAIN-KEYWORD,speedtest
-USER-AGENT,SpeedTest*

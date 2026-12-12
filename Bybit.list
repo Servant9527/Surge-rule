@@ -30,9 +30,5 @@ DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,geetest.com
 
 # User-Agent rules for mobile app
-USER-AGENT,*Bybit*
-USER-AGENT,Bybit*
 
 # Process rules for mobile app (backup)
-PROCESS-NAME,com.bybit.app
-PROCESS-NAME,com.bybit.global
