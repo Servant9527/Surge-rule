@@ -8,7 +8,7 @@
 # IP-ASN: 1
 # IP-CIDR: 8244
 # IP-CIDR6: 4312
-# TOTAL: 123125
+# TOTAL: 74 (actual, header fixed 2026-12-23; wide TLD suffix ms/wang/yun/alibaba/taobao kept, pending user decision)
 DOMAIN-SUFFIX,cn
 DOMAIN-SUFFIX,ms
 DOMAIN-SUFFIX,alibaba

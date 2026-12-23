@@ -7,7 +7,7 @@
 # DOMAIN-SUFFIX: 34993
 # IP-CIDR: 115
 # IP-CIDR6: 4
-# TOTAL: 35324
+# TOTAL: 50 (actual, header fixed 2026-12-23)
 DOMAIN-KEYWORD,amazon
 DOMAIN-KEYWORD,avoddashs
 DOMAIN-KEYWORD,bbcfmt
