@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7
 # REPO: https://gitlab.com/blackmatrix7/ios_rule_script
 # UPDATED: 2026-10-28 05:43:03
-# DOMAIN: 271
-# DOMAIN-KEYWORD: 13
-# DOMAIN-SUFFIX: 110207
-# IP-ASN: 1
-# IP-CIDR: 8244
-# IP-CIDR6: 4312
-# TOTAL: 74 (actual, header fixed 2026-12-23; wide TLD suffix ms/wang/yun/alibaba/taobao kept, pending user decision)
+# DOMAIN: 0
+# DOMAIN-KEYWORD: 23
+# DOMAIN-SUFFIX: 51
+# IP-ASN: 0
+# IP-CIDR: 0
+# IP-CIDR6: 0
+# TOTAL: 74 (actual, header fixed 2026-12-23; wide TLD suffix ms/wang/yun/alibaba/taobao kept, pending user decision); order: business rules before China/Global in main config
 DOMAIN-SUFFIX,cn
 DOMAIN-SUFFIX,ms
 DOMAIN-SUFFIX,alibaba
